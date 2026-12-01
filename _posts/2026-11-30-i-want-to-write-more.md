@@ -1,6 +1,6 @@
 ---
 title: I Want to Write More
-comments_id: auto
+comments_id: 11
 tags:
 - ai
 - writing
