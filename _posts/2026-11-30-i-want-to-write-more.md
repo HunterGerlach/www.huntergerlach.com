@@ -15,8 +15,8 @@ We've already broadened what we mean by reading. When someone tells me they've r
 I think we can afford writers some of that same latitude. I'm more interested in what someone has to share and what I can learn from them than whether they typed every word themselves.
 
 > Writing is thinking. To write well is to think clearly. That's why it's so hard.
->
-> [David McCullough, interview with Bruce Cole, 2002](https://www.neh.gov/about/awards/jefferson-lecture/david-mccullough-biography)
+
+[David McCullough, interview with Bruce Cole, 2002](https://www.neh.gov/about/awards/jefferson-lecture/david-mccullough-biography)
 
 I'd argue that conversation is also a form of thinking. I've found that working through ideas with AI, much like writing, forces me to clarify what I actually think.
 
